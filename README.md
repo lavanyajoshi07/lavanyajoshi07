@@ -4,8 +4,8 @@
 
 <br/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+scalable+AI-powered+full+stack+products;GenAI+%7C+RAG+%7C+LLMs+%7C+AI+Agents+%7C+MCP;3rd+Year+CSE+%40+Graphic+Era+Hill+University;AI+Full+Stack+Developer+Intern+%40+TBI" alt="Typing SVG" />
+<a href="https://git.io/typing-svg" target="_blank" rel="noopener noreferrer">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=800&lines=Building+scalable+AI-powered+full+stack+products;GenAI+%7C+RAG+%7C+LLMs+%7C+AI+Agents+%7C+MCP;3rd+Year+CSE+%40+Graphic+Era+Hill+University;AI+Full+Stack+Dev+Intern+%40+TBI" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -16,10 +16,10 @@
 
 <br/><br/>
 
-<a href="https://lavanyajoshi.in"><img src="https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d0221"/></a>
-<a href="https://www.linkedin.com/in/lavanyajoshi889"><img src="https://img.shields.io/badge/LinkedIn-6d28d9?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d0221"/></a>
-<a href="mailto:lavanyajoshi889@gmail.com"><img src="https://img.shields.io/badge/Email-8b5cf6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d0221"/></a>
-<a href="https://github.com/lavanyajoshi07"><img src="https://img.shields.io/badge/GitHub-4c1d95?style=for-the-badge&logo=github&logoColor=white&labelColor=0d0221"/></a>
+<a href="https://lavanyajoshi.in" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d0221"/></a>
+<a href="https://www.linkedin.com/in/lavanyajoshi889" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-6d28d9?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d0221"/></a>
+<a href="mailto:lavanyajoshi889@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-8b5cf6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d0221"/></a>
+<a href="https://github.com/lavanyajoshi07" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-4c1d95?style=for-the-badge&logo=github&logoColor=white&labelColor=0d0221"/></a>
 
 <br/><br/>
 
@@ -118,7 +118,7 @@ An AI-powered guest engagement and event intelligence platform built with a mode
 | **Performance** | Optimized API routes with server-side rendering |
 | **Security** | Auth-protected routes with NextAuth.js |
 | **Impact** | AI-driven guest interaction and engagement automation |
-| **Repository** | [GuestPulseAI](https://github.com/lavanyajoshi07/GuestPulseAI.git) |
+| **Repository** | <a href="https://github.com/lavanyajoshi07/GuestPulseAI.git" target="_blank" rel="noopener noreferrer">GuestPulseAI</a> |
 
 GuestPulse AI combines a clean full stack architecture with LLM-powered intelligence to automate and enhance guest engagement workflows, showcasing practical GenAI integration in a production-style application.
 
@@ -137,7 +137,7 @@ A full stack health-tracking application designed for cycle tracking, prediction
 | **Performance** | Responsive UI with efficient state and data handling |
 | **Security** | Secure user authentication and private data handling |
 | **Impact** | Practical health-tech utility with real-world usability |
-| **Repository** | [PeriodTracker](https://github.com/lavanyajoshi07/PeriodTracker.git) |
+| **Repository** | <a href="https://github.com/lavanyajoshi07/PeriodTracker.git" target="_blank" rel="noopener noreferrer">PeriodTracker</a> |
 
 Built to be simple, private, and reliable, Period Tracker demonstrates strong fundamentals in full stack CRUD architecture, UI/UX design, and secure data management.
 
@@ -156,7 +156,7 @@ A collaborative project exploring 3D printing workflows and tooling, built with 
 | **Performance** | Lightweight and efficient implementation |
 | **Security** | Standard repository access controls |
 | **Impact** | Practical tooling for 3D printing workflows |
-| **Repository** | [3DPrinting](https://github.com/amitpadhan07/3DPrinting.git) |
+| **Repository** | <a href="https://github.com/amitpadhan07/3DPrinting.git" target="_blank" rel="noopener noreferrer">3DPrinting</a> |
 
 This project reflects strong collaborative engineering skills, contributing to a shared codebase alongside fellow developers.
 
@@ -232,10 +232,10 @@ Working as an AI Full Stack Developer Intern, building and shipping AI-integrate
 
 <div align="center">
 
-<a href="https://leetcode.com/lavanyajoshi07"><img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=orange"/></a>
-<a href="https://www.geeksforgeeks.org/user/lavanyajoshi07"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/></a>
-<a href="https://www.hackerrank.com/lavanyajoshi07"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/></a>
-<a href="https://www.codechef.com/users/lavanyajoshi07"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/></a>
+<a href="https://leetcode.com/lavanyajoshi07" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=orange"/></a>
+<a href="https://www.geeksforgeeks.org/user/lavanyajoshi07" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/></a>
+<a href="https://www.hackerrank.com/lavanyajoshi07" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/></a>
+<a href="https://www.codechef.com/users/lavanyajoshi07" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/></a>
 
 </div>
 
@@ -311,10 +311,10 @@ Open To:    Internships, Freelance opportunities
 
 <div align="center">
 
-<a href="mailto:lavanyajoshi889@gmail.com"><img src="https://img.shields.io/badge/Gmail-4c1d95?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/lavanyajoshi889"><img src="https://img.shields.io/badge/LinkedIn-6d28d9?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/lavanyajoshi07"><img src="https://img.shields.io/badge/GitHub-7c3aed?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://lavanyajoshi.in"><img src="https://img.shields.io/badge/Portfolio-8b5cf6?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="mailto:lavanyajoshi889@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Gmail-4c1d95?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/lavanyajoshi889" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-6d28d9?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://github.com/lavanyajoshi07" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-7c3aed?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://lavanyajoshi.in" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-8b5cf6?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 
 </div>
 
