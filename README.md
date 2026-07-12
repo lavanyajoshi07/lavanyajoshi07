@@ -1,691 +1,329 @@
-
 <div align="center">
 
-# <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=35&duration=3500&pause=1000&color=8A2BE2&center=true&vCenter=true&width=900&lines=Hi+%F0%9F%91%8B+I'm+Lavanya+Joshi;Full+Stack+Developer+%7C+AI+Engineer;Building+Scalable+Solutions+that+Bridge+Creativity+and+Code;AI+Full+Stack+Developer+Intern+%40+TBI;Welcome+to+my+GitHub+Profile!" alt="Typing SVG"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:4c1d95,100:7c3aed&height=280&section=header&text=Lavanya%20Joshi&fontSize=60&fontColor=e9d5ff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Engineer&descAlignY=58&descSize=20" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=8A2BE2&text=Lavanya%20Joshi&fontAlign=50&fontAlignY=38&fontColor=ffffff&desc=Full%20Stack%20Developer%20|%20AI%20Engineer&descAlign=50&descAlignY=60"/>
+<br/>
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+scalable+AI-powered+full+stack+products;GenAI+%7C+RAG+%7C+LLMs+%7C+AI+Agents+%7C+MCP;3rd+Year+CSE+%40+Graphic+Era+Hill+University;AI+Full+Stack+Developer+Intern+%40+TBI" alt="Typing SVG" />
+</a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/B.Tech-CSE%203rd%20Year-4c1d95?style=flat-square&labelColor=0d0221"/>
+<img src="https://img.shields.io/badge/Graphic%20Era%20Hill%20University-7c3aed?style=flat-square&labelColor=0d0221"/>
+<img src="https://img.shields.io/badge/📍-Dehradun%2C%20Uttarakhand-6d28d9?style=flat-square&labelColor=0d0221"/>
+
+<br/><br/>
+
+<a href="https://lavanyajoshi.in"><img src="https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d0221"/></a>
+<a href="https://www.linkedin.com/in/lavanyajoshi889"><img src="https://img.shields.io/badge/LinkedIn-6d28d9?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d0221"/></a>
+<a href="mailto:lavanyajoshi889@gmail.com"><img src="https://img.shields.io/badge/Email-8b5cf6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d0221"/></a>
+<a href="https://github.com/lavanyajoshi07"><img src="https://img.shields.io/badge/GitHub-4c1d95?style=for-the-badge&logo=github&logoColor=white&labelColor=0d0221"/></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=lavanyajoshi07&style=flat-square&color=7c3aed&label=Profile+Views"/>
+<img src="https://img.shields.io/github/followers/lavanyajoshi07?style=flat-square&color=7c3aed&labelColor=0d0221&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/github/stars/lavanyajoshi07?style=flat-square&color=7c3aed&labelColor=0d0221&logo=github&logoColor=white"/>
 
 </div>
 
----
+<br/>
 
-<div align="center">
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lavanyajoshi.in)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Lavanya%20Joshi-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/lavanyajoshi889)
-[![Email](https://img.shields.io/badge/Email-lavanyajoshi889@gmail.com-red?style=for-the-badge&logo=gmail)](mailto:lavanyajoshi889@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-lavanyajoshi07-181717?style=for-the-badge&logo=github)](https://github.com/lavanyajoshi07)
+## 🪐 About Me
 
-</div>
+<img align="right" width="280" src="https://raw.githubusercontent.com/mayhemantt/mayhemantt/Update/svg/Bottom.svg"/>
 
----
+I'm **Lavanya Joshi**, a full stack developer and AI engineer focused on building production-grade, AI-powered software. I'm currently a **3rd year CSE student at Graphic Era Hill University**, and an **AI Full Stack Developer Intern at TBI**, where I design and ship end-to-end AI SaaS products.
 
-# 💜 About Me
+- 🧠 Strong foundation in **software engineering**, **data structures & algorithms**, and **system design**
+- 🤖 Hands-on experience with **AI/ML**, **Generative AI**, and **LLM-powered applications**
+- 🛠️ Full stack builder — comfortable across frontend, backend, databases, and cloud deployment
+- 🚀 Product engineering mindset — I ship things end-to-end, not just prototypes
+- 📍 Based in Dehradun, Uttarakhand, India
 
-<img align="right" width="350" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExN2Y5NjRrZTV5MXR2YzNzbWQwNjR0cnUwZWJyaWFsdjFzYWVxOG95YiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/coxQHKASG60HrHtvkt/giphy.gif">
-
-🎓 **B.Tech (3rd Year)** Computer Science & Engineering  
-🏫 Graphic Era Hill University
-
-💼 **AI Full Stack Developer Intern**
-- Technology Business Incubator (TBI)
-- June 2026 – Present
-
-📍 **Location**
-- Dehradun, Uttarakhand, India
-
-💡 **Professional Quote**
-
-> **"Building scalable solutions that bridge creativity and code."**
-
----
-
-## 🚀 What I Do
-
-✨ Build modern Full Stack Applications
-
-🤖 Develop AI-powered SaaS Products
-
-🌐 Design Responsive Web Applications
-
-⚡ Integrate LLMs and AI APIs
-
-📊 Create Scalable Backend Systems
-
----
-
-# 🌱 Current Focus
+**🎯 Open To:**
 
 ```yaml
-Learning:
-  - Generative AI
-  - Advanced Full Stack Development
-
-Building:
-  - AI SaaS Applications
-  - Modern Full Stack Products
-
-Exploring:
-  - LLMs
-  - RAG
-  - MCP
-  - AI Agents
-
-Open To:
-  - Internship Opportunities
-  - Freelance Projects
+Internships:   AI Engineering, Full Stack Development
+Freelance:     Full Stack + AI/GenAI Projects
+Collaboration: Open Source, AI SaaS Products
 ```
 
----
+<br/>
 
-# 🛠 Tech Stack
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
-## 👨‍💻 Languages
+## 🧬 Tech Stack
 
-<p align="left">
+**Languages**
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python,typescript"/>
+<img src="https://skillicons.dev/icons?i=c,cpp,python,typescript&theme=dark"/>
 
-</p>
+**Frontend**
 
----
+<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind&theme=dark"/>
 
-## 🎨 Frontend Development
+**Backend & Databases**
 
-<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres&theme=dark"/>
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind"/>
+**Cloud, DevOps & Tooling**
 
-</p>
+<img src="https://skillicons.dev/icons?i=vercel,render,git,github,vscode,postman&theme=dark"/>
 
----
+**AI / Auth**
 
-## ⚙ Backend Development
+<img src="https://img.shields.io/badge/Google%20Gemini%20API-4c1d95?style=flat-square&logo=google&logoColor=white"/>
+<img src="https://img.shields.io/badge/NextAuth.js-6d28d9?style=flat-square&logo=auth0&logoColor=white"/>
 
-<p>
+<br/>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express"/>
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
-</p>
+## 🤖 AI / ML Expertise
 
----
+<div align="center">
 
-## 🗄 Database
+| Domain | Proficiency | Details |
+|---|:---:|---|
+| **Generative AI** | ⭐⭐⭐⭐☆ | Building GenAI-powered full stack SaaS applications |
+| **LLM Integration** | ⭐⭐⭐⭐☆ | Google Gemini API, prompt engineering, applied LLM workflows |
+| **RAG Systems** | ⭐⭐⭐☆☆ | Exploring Retrieval-Augmented Generation pipelines |
+| **AI Agents** | ⭐⭐⭐☆☆ | Exploring autonomous agent architectures |
+| **MCP (Model Context Protocol)** | ⭐⭐⭐☆☆ | Exploring MCP-based tool integration for AI systems |
+| **Applied AI Product Engineering** | ⭐⭐⭐⭐☆ | Shipping AI features into production full stack apps |
 
-<p>
+</div>
 
-<img src="https://skillicons.dev/icons?i=mongodb,postgres"/>
+<br/>
 
-</p>
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
----
-
-## 🚀 Deployment & Cloud
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=vercel,render"/>
-
-</p>
-
----
-
-## 🤖 AI Tools
-
-| Technology | Experience |
-|------------|------------|
-| Google Gemini API | ⭐⭐⭐⭐⭐ |
-| Prompt Engineering | ⭐⭐⭐⭐⭐ |
-| AI SaaS Development | ⭐⭐⭐⭐☆ |
-| LLM Integration | ⭐⭐⭐⭐☆ |
-| RAG | ⭐⭐⭐☆☆ |
-| MCP | ⭐⭐⭐☆☆ |
-| AI Agents | ⭐⭐⭐☆☆ |
-
----
-
-## ⚡ Development Tools
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman"/>
-
-</p>
-
----
-
-## 📈 Profile Views
-
-<p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=lavanyajoshi07&label=Profile+Views&color=8A2BE2&style=for-the-badge"/>
-
-</p>
-
----
-
-# 🚀 Featured Projects
-
-<details open>
-<summary><b>🤖 GuestPulse AI</b></summary>
-
-### AI-Powered Guest Review Analytics Platform
-
-An intelligent SaaS application that transforms customer feedback into actionable insights using Generative AI.
-
-### ✨ Features
-
-- 🤖 AI-powered sentiment analysis
-- 📊 Smart review dashboard
-- 📈 Analytics & reports
-- 🔐 Secure authentication
-- 📱 Responsive UI
-- ⚡ Real-time insights
-
-### 🛠 Tech Stack
-
-`Next.js`
-`React`
-`TypeScript`
-`Tailwind CSS`
-`Node.js`
-`MongoDB`
-`Google Gemini API`
-`NextAuth`
-
-### Links
-
-🔗 Repository:
-https://github.com/lavanyajoshi07/GuestPulseAI
-
-</details>
-
----
+## 🚀 Featured Projects
 
 <details>
-<summary><b>🌸 Period Tracker</b></summary>
+<summary><b>🎙️ GuestPulse AI</b></summary>
+<br/>
 
-### Women's Health Tracking Application
+An AI-powered guest engagement and event intelligence platform built with a modern full stack architecture and integrated generative AI capabilities.
 
-A modern full-stack application that helps users monitor and manage menstrual health through an intuitive and responsive interface.
+| Category | Details |
+|---|---|
+| **Stack** | Next.js, React.js, Tailwind CSS, Node.js, MongoDB, Google Gemini API |
+| **Scale** | Full stack SaaS-style application |
+| **Performance** | Optimized API routes with server-side rendering |
+| **Security** | Auth-protected routes with NextAuth.js |
+| **Impact** | AI-driven guest interaction and engagement automation |
+| **Repository** | [GuestPulseAI](https://github.com/lavanyajoshi07/GuestPulseAI.git) |
 
-### Features
-
-- 📅 Cycle Tracking
-- 🔔 Reminder System
-- 📊 Health Analytics
-- 📱 Mobile Responsive
-- 🔐 Secure Authentication
-
-### Tech Stack
-
-Next.js
-
-React.js
-
-Tailwind CSS
-
-Node.js
-
-Express.js
-
-MongoDB
-
-### Repository
-
-https://github.com/lavanyajoshi07/PeriodTracker
+GuestPulse AI combines a clean full stack architecture with LLM-powered intelligence to automate and enhance guest engagement workflows, showcasing practical GenAI integration in a production-style application.
 
 </details>
-
----
 
 <details>
-<summary><b>🖨 3D Printing Website</b></summary>
+<summary><b>🩸 Period Tracker</b></summary>
+<br/>
 
-### Modern Business Website
+A full stack health-tracking application designed for cycle tracking, predictions, and personal wellness insights with a clean, responsive interface.
 
-A responsive website designed for showcasing 3D printing services, products, and business information.
+| Category | Details |
+|---|---|
+| **Stack** | Next.js, React.js, Tailwind CSS, Express.js, MongoDB |
+| **Scale** | Full stack web application |
+| **Performance** | Responsive UI with efficient state and data handling |
+| **Security** | Secure user authentication and private data handling |
+| **Impact** | Practical health-tech utility with real-world usability |
+| **Repository** | [PeriodTracker](https://github.com/lavanyajoshi07/PeriodTracker.git) |
 
-### Features
-
-- Responsive Design
-- Interactive UI
-- Product Showcase
-- Contact Forms
-- Fast Performance
-
-### Tech Stack
-
-React.js
-
-Tailwind CSS
-
-Node.js
-
-### Repository
-
-https://github.com/amitpadhan07/3DPrinting
+Built to be simple, private, and reliable, Period Tracker demonstrates strong fundamentals in full stack CRUD architecture, UI/UX design, and secure data management.
 
 </details>
 
----
+<details>
+<summary><b>🖨️ 3D Printing</b></summary>
+<br/>
 
-# 💼 Experience
+A collaborative project exploring 3D printing workflows and tooling, built with a focus on clean engineering and practical utility.
 
-## AI Full Stack Developer Intern
+| Category | Details |
+|---|---|
+| **Stack** | JavaScript / Web Technologies |
+| **Scale** | Collaborative open-source project |
+| **Performance** | Lightweight and efficient implementation |
+| **Security** | Standard repository access controls |
+| **Impact** | Practical tooling for 3D printing workflows |
+| **Repository** | [3DPrinting](https://github.com/amitpadhan07/3DPrinting.git) |
 
-🏢 Technology Business Incubator (TBI)
+This project reflects strong collaborative engineering skills, contributing to a shared codebase alongside fellow developers.
 
-📅 June 2026 – Present
+</details>
 
-### Responsibilities
+<br/>
 
-✔ Developing AI-powered Full Stack Applications
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
-✔ Integrating Google Gemini API
+## 💼 Experience
 
-✔ Building scalable backend services
+**AI Full Stack Developer Intern** · TBI
+`June 2026 — Present`
 
-✔ Creating responsive modern UI
+Working as an AI Full Stack Developer Intern, building and shipping AI-integrated full stack applications from the ground up.
 
-✔ Database design using MongoDB & PostgreSQL
+- 🔧 Designed and developed full stack features across frontend and backend
+- 🤖 Integrated Generative AI capabilities into product workflows
+- 🗄️ Worked with modern databases and cloud deployment pipelines
+- 🚀 Collaborated in a fast-paced, product-driven engineering environment
 
-✔ Deployment using Vercel & Render
+`Next.js` `React.js` `Node.js` `MongoDB` `PostgreSQL` `Google Gemini API` `Full Stack Development`
 
-✔ Collaborating with development team
+<br/>
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
-# 🎓 Education
-
-## Graphic Era Hill University
-
-**Bachelor of Technology**
-
-Computer Science & Engineering
-
-📅 Third Year
-
----
-
-# 🏆 Certifications
-
-| Certificate | Status |
-|-------------|--------|
-| Oracle | ✅ |
-| Google AI | ✅ |
-| Cisco Cybersecurity | ✅ |
-| NPTEL Programming in C++ | ✅ |
-
----
-
-# 💡 Core Expertise
-
-| Domain | Level |
-|----------|--------|
-| Full Stack Development | ⭐⭐⭐⭐⭐ |
-| AI Application Development | ⭐⭐⭐⭐☆ |
-| Frontend Development | ⭐⭐⭐⭐⭐ |
-| Backend Development | ⭐⭐⭐⭐☆ |
-| Database Design | ⭐⭐⭐⭐☆ |
-| API Integration | ⭐⭐⭐⭐⭐ |
-| Responsive UI Design | ⭐⭐⭐⭐⭐ |
-
----
-
-# 📚 Currently Learning
-
-- Generative AI
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- Model Context Protocol (MCP)
-- AI Agents
-- Advanced System Design
-
----
-
-# ⭐ Highlights
-
-✨ AI Full Stack Developer Intern
-
-🚀 Building AI SaaS Applications
-
-💻 Passionate about Full Stack Development
-
-🤖 Exploring Intelligent AI Systems
-
-🌍 Open to Internship Opportunities
-
-💼 Available for Freelance Projects
----
-
-# 📊 GitHub Analytics
+## 🏆 Achievements
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=lavanyajoshi07&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lavanyajoshi07&layout=compact&theme=tokyonight&hide_border=true"/>
+| Recognition | Details |
+|---|---|
+| 🎓 **Academic Standing** | 3rd Year CSE Student, Graphic Era Hill University |
+| 💼 **Internship** | AI Full Stack Developer Intern at TBI |
+| 📜 **Certifications** | Oracle, Google AI, Cisco, NPTEL |
+| 🧩 **Problem Solving** | Active LeetCode problem solver |
 
 </div>
 
----
+<br/>
 
-# 🔥 GitHub Streak
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
+
+## 📜 Certifications
+
+**AWS**
+
+<img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+
+**Oracle**
+
+<img src="https://img.shields.io/badge/Oracle%20Certified-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
+
+**Google**
+
+<img src="https://img.shields.io/badge/Google%20AI-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+
+**NPTEL**
+
+<img src="https://img.shields.io/badge/NPTEL-C%2B%2B%20Programming-6d28d9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/NPTEL-Cybersecurity-6d28d9?style=for-the-badge"/>
+
+**Cisco**
+
+<img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
+
+## 💻 Coding Profiles
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=lavanyajoshi07&theme=tokyonight&hide_border=true"/>
+<a href="https://leetcode.com/lavanyajoshi07"><img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=orange"/></a>
+<a href="https://www.geeksforgeeks.org/user/lavanyajoshi07"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/></a>
+<a href="https://www.hackerrank.com/lavanyajoshi07"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/></a>
+<a href="https://www.codechef.com/users/lavanyajoshi07"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/></a>
 
 </div>
 
----
+<br/>
 
-# 🏆 GitHub Trophies
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=lavanyajoshi07&theme=tokyonight&no-frame=true&row=2&column=4"/>
+<img src="https://github-readme-stats.vercel.app/api?username=lavanyajoshi07&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d0221&title_color=a78bfa&icon_color=7c3aed&text_color=e9d5ff" width="49%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=lavanyajoshi07&theme=tokyonight&hide_border=true&background=0d0221&stroke=7c3aed&ring=a78bfa&fire=8b5cf6&currStreakLabel=e9d5ff" width="49%"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lavanyajoshi07&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d0221&title_color=a78bfa&text_color=e9d5ff" width="49%"/>
 
 </div>
 
----
+<br/>
 
-# 📈 Contribution Graph
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
+
+## 🏅 GitHub Trophies
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=lavanyajoshi07&theme=tokyo-night&hide_border=true"/>
+<img src="https://github-profile-trophy.vercel.app/?username=lavanyajoshi07&theme=algolia&no-frame=true&column=7&margin-w=10&margin-h=10"/>
 
 </div>
 
----
+<br/>
 
-# 💻 Coding Profiles
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
+
+## 📈 Contribution Activity
 
 <div align="center">
 
-<a href="https://leetcode.com/">
-<img src="https://img.shields.io/badge/LeetCode-Active-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=lavanyajoshi07&theme=react-dark&bg_color=0d0221&color=a78bfa&line=7c3aed&point=e9d5ff&hide_border=true"/>
 
 </div>
 
----
+<br/>
 
-# ⚙ Development Workflow
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
-```text
-      💡 Idea
-         │
-         ▼
-    UI / UX Design
-         │
-         ▼
-  Frontend Development
-         │
-         ▼
- Backend Development
-         │
-         ▼
- Database Design
-         │
-         ▼
- AI Integration
-         │
-         ▼
- Testing & Debugging
-         │
-         ▼
- Deployment
-```
-
----
-
-# 💜 Developer Philosophy
-
-> "Building scalable solutions that bridge creativity and code."
-
-I enjoy creating applications that solve real-world problems using
-modern web technologies and Artificial Intelligence.
-
-My goal is to develop software that is:
-
-✨ Scalable
-
-🚀 Fast
-
-🤖 AI Powered
-
-🔒 Secure
-
-📱 Responsive
-
-🌍 User Friendly
-
----
-
-# 📬 Connect With Me
+## 🐍 Contribution Snake
 
 <div align="center">
 
-<a href="https://lavanyajoshi.in">
-<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/lavanyajoshi889">
-<img src="https://img.shields.io/badge/LinkedIn-Lavanya%20Joshi-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:lavanyajoshi889@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-lavanyajoshi889%40gmail.com-EA4335?style=for-the-badge&logo=gmail"/>
-</a>
-
-<a href="https://github.com/lavanyajoshi07">
-<img src="https://img.shields.io/badge/GitHub-lavanyajoshi07-181717?style=for-the-badge&logo=github"/>
-</a>
+<img src="https://raw.githubusercontent.com/lavanyajoshi07/lavanyajoshi07/output/github-contribution-grid-snake-dark.svg"/>
 
 </div>
 
----
+<br/>
 
-# ❤️ Thanks For Visiting
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
-<div align="center">
-
-⭐ If you like my work, consider starring my repositories.
-
-🤝 I'm always happy to collaborate on innovative Full Stack and AI projects.
-
-🚀 Let's build something amazing together!
-
-</div>
-
----
----
-
-# 🎯 Current Focus
+## 🎯 Current Focus
 
 ```yaml
-Learning:
-  - Generative AI
-  - Advanced Full Stack Development
-  - System Design
-  - Cloud Technologies
-
-Building:
-  - AI SaaS Applications
-  - Full Stack Products
-  - Intelligent Automation Solutions
-  - Scalable Web Platforms
-
-Exploring:
-  - Large Language Models (LLMs)
-  - Retrieval-Augmented Generation (RAG)
-  - Model Context Protocol (MCP)
-  - AI Agents
-  - AI Workflows
-
-Open To:
-  - Software Engineering Internships
-  - AI Engineering Internships
-  - Freelance Opportunities
+Learning:   GenAI
+Building:   AI SaaS applications, Full Stack products
+Exploring:  LLMs, RAG, MCP (Model Context Protocol), AI Agents
+Open To:    Internships, Freelance opportunities
 ```
 
----
+<br/>
 
-# 🌍 Connect With Me
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
-<div align="center">
-
-<a href="https://lavanyajoshi.in">
-<img src="https://img.shields.io/badge/🌐_Portfolio-Visit_Website-8A2BE2?style=for-the-badge"/>
-</a>
-
-<a href="https://www.linkedin.com/in/lavanyajoshi889">
-<img src="https://img.shields.io/badge/LinkedIn-Lavanya_Joshi-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:lavanyajoshi889@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-lavanyajoshi889%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/lavanyajoshi07">
-<img src="https://img.shields.io/badge/GitHub-lavanyajoshi07-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-# 💜 Let's Build Something Amazing
+## 🔗 Connect With Me
 
 <div align="center">
 
-### Building scalable solutions that bridge creativity and code.
-
-I'm passionate about developing modern full-stack applications powered by Artificial Intelligence.
-
-From intuitive user experiences to scalable backend systems, I enjoy transforming ideas into impactful digital products.
-
-If you're looking for someone enthusiastic about AI, Full Stack Development, and building meaningful software, I'd love to connect.
+<a href="mailto:lavanyajoshi889@gmail.com"><img src="https://img.shields.io/badge/Gmail-4c1d95?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/lavanyajoshi889"><img src="https://img.shields.io/badge/LinkedIn-6d28d9?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://github.com/lavanyajoshi07"><img src="https://img.shields.io/badge/GitHub-7c3aed?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://lavanyajoshi.in"><img src="https://img.shields.io/badge/Portfolio-8b5cf6?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 
 </div>
 
----
-
-# 📈 Development Philosophy
+<br/>
 
 <div align="center">
 
-| Principle | Description |
-|------------|-------------|
-| 💡 Innovation | Build products that solve real-world problems |
-| 🚀 Scalability | Design systems that grow with users |
-| 🤖 AI First | Integrate intelligence wherever it creates value |
-| 🎯 User Focus | Prioritize usability and meaningful experiences |
-| 🔒 Security | Build secure and reliable applications |
-| 📚 Continuous Learning | Stay curious and keep improving |
+### *"Building scalable solutions that bridge creativity and code."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:4c1d95,100:0d0221&height=150&section=footer"/>
 
 </div>
-
----
-
-# 💻 Development Workflow
-
-```text
-           💡 Idea
-              │
-              ▼
-      Product Research
-              │
-              ▼
-         UI / UX Design
-              │
-              ▼
-    Frontend Development
-              │
-              ▼
-     Backend Development
-              │
-              ▼
-      Database Architecture
-              │
-              ▼
-       AI Integration
-              │
-              ▼
-      Testing & Debugging
-              │
-              ▼
-     Deployment & Scaling
-              │
-              ▼
-        Continuous Updates
-```
-
----
-
-# 📊 GitHub Contributions
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lavanyajoshi07&theme=tokyonight"/>
-
-</div>
-
----
-
-# 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/lavanyajoshi07/lavanyajoshi07/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation"/>
-
-</div>
-
-> **Note:** Enable this by adding the GitHub Action that generates the snake animation.
-
----
-
-# ☕ Support My Work
-
-<div align="center">
-
-If you like my projects,
-
-⭐ Star my repositories
-
-🍴 Fork them
-
-🤝 Connect with me on LinkedIn
-
-💡 Let's collaborate on AI & Full Stack Projects
-
-</div>
-
----
-
-# 📌 Fun Facts
-
-- 💜 AI + Full Stack is my favorite combination.
-- 🚀 I enjoy building scalable SaaS products.
-- 📖 I believe every project is an opportunity to learn.
-- 🌍 Technology should create meaningful impact.
-- ☕ Coffee + Code + Music = Productive Day.
-
----
-
-# ❤️ Thanks for Visiting
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=8A2BE2&center=true&vCenter=true&width=650&lines=Thank+You+for+Visiting!;Happy+Coding!;Let's+Build+Something+Amazing+Together!" />
-
-<br><br>
-
-**"Building scalable solutions that bridge creativity and code."**
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=120&section=footer"/>
