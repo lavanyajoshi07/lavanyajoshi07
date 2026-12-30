@@ -80,26 +80,8 @@ Collaboration: Open Source, AI SaaS Products
 <img src="https://img.shields.io/badge/Google%20Gemini%20API-4c1d95?style=flat-square&logo=google&logoColor=white"/>
 <img src="https://img.shields.io/badge/NextAuth.js-6d28d9?style=flat-square&logo=auth0&logoColor=white"/>
 
-<br/>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
-## 🤖 AI / ML Expertise
-
-<div align="center">
-
-| Domain | Proficiency | Details |
-|---|:---:|---|
-| **Generative AI** | ⭐⭐⭐⭐☆ | Building GenAI-powered full stack SaaS applications |
-| **LLM Integration** | ⭐⭐⭐⭐☆ | Google Gemini API, prompt engineering, applied LLM workflows |
-| **RAG Systems** | ⭐⭐⭐☆☆ | Exploring Retrieval-Augmented Generation pipelines |
-| **AI Agents** | ⭐⭐⭐☆☆ | Exploring autonomous agent architectures |
-| **MCP (Model Context Protocol)** | ⭐⭐⭐☆☆ | Exploring MCP-based tool integration for AI systems |
-| **Applied AI Product Engineering** | ⭐⭐⭐⭐☆ | Shipping AI features into production full stack apps |
-
-</div>
-
-<br/>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
@@ -180,24 +162,6 @@ Working as an AI Full Stack Developer Intern, building and shipping AI-integrate
 
 `Next.js` `React.js` `Node.js` `MongoDB` `PostgreSQL` `Google Gemini API` `Full Stack Development`
 
-<br/>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
-
-## 🏆 Achievements
-
-<div align="center">
-
-| Recognition | Details |
-|---|---|
-| 🎓 **Academic Standing** | 3rd Year CSE Student, Graphic Era Hill University |
-| 💼 **Internship** | AI Full Stack Developer Intern at TBI |
-| 📜 **Certifications** | Oracle, Google AI, Cisco, NPTEL |
-| 🧩 **Problem Solving** | Active LeetCode problem solver |
-
-</div>
-
-<br/>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
@@ -224,106 +188,11 @@ Working as an AI Full Stack Developer Intern, building and shipping AI-integrate
 
 <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
 
-<br/>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
-## 💻 Coding Profiles
 
-<div align="center">
 
-<a href="https://leetcode.com/lavanyajoshi07" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=orange"/></a>
-<a href="https://www.geeksforgeeks.org/user/lavanyajoshi07" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/></a>
-<a href="https://www.hackerrank.com/lavanyajoshi07" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/></a>
-<a href="https://www.codechef.com/users/lavanyajoshi07" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/></a>
 
-</div>
 
-<br/>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=lavanyajoshi07&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d0221&title_color=a78bfa&icon_color=7c3aed&text_color=e9d5ff" width="49%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=lavanyajoshi07&theme=tokyonight&hide_border=true&background=0d0221&stroke=7c3aed&ring=a78bfa&fire=8b5cf6&currStreakLabel=e9d5ff" width="49%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lavanyajoshi07&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d0221&title_color=a78bfa&text_color=e9d5ff" width="49%"/>
-
-</div>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
-
-## 🏅 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=lavanyajoshi07&theme=algolia&no-frame=true&column=7&margin-w=10&margin-h=10"/>
-
-</div>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=lavanyajoshi07&theme=react-dark&bg_color=0d0221&color=a78bfa&line=7c3aed&point=e9d5ff&hide_border=true"/>
-
-</div>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/lavanyajoshi07/lavanyajoshi07/output/github-contribution-grid-snake-dark.svg"/>
-
-</div>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
-
-## 🎯 Current Focus
-
-```yaml
-Learning:   GenAI
-Building:   AI SaaS applications, Full Stack products
-Exploring:  LLMs, RAG, MCP (Model Context Protocol), AI Agents
-Open To:    Internships, Freelance opportunities
-```
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
-
-## 🔗 Connect With Me
-
-<div align="center">
-
-<a href="mailto:lavanyajoshi889@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Gmail-4c1d95?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/lavanyajoshi889" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-6d28d9?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/lavanyajoshi07" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-7c3aed?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://lavanyajoshi.in" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-8b5cf6?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-### *"Building scalable solutions that bridge creativity and code."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:4c1d95,100:0d0221&height=150&section=footer"/>
-
-</div>
