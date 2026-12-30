@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:4c1d95,100:7c3aed&height=280&section=header&text=Lavanya%20Joshi&fontSize=60&fontColor=e9d5ff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Engineer&descAlignY=58&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:4c1d95,100:7c3aed&height=280&section=header&text=Lavanya%20Joshi&fontSize=60&fontColor=e9d5ff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=58&descSize=20" width="100%"/>
 
 <br/>
 
@@ -30,8 +30,6 @@
 </div>
 
 <br/>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
 
 ## 🪐 About Me
 
